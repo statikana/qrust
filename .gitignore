@@ -4,3 +4,5 @@ flake.lock
 .target/
 .antlr/
 parse/
+/output
+/output.o
